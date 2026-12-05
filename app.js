@@ -16,7 +16,8 @@
 
   const screens = {
     ktune: { title: "KTune", icon: "assets/ktune.svg", shot: "assets/ktune-overview", dark: true },
-    ktasks: { title: "KTasks", icon: "assets/ktasks.svg", shot: "assets/ktasks-summary", dark: false }
+    ktasks: { title: "KTasks", icon: "assets/ktasks.svg", shot: "assets/ktasks-summary", dark: false },
+    kepler: { title: "Kepler", icon: "assets/kepler.svg", shot: "assets/kepler-chat", dark: true }
   };
 
   const labels = {
@@ -30,7 +31,7 @@
     navAbout: "Sobre",
     heroKicker: "Apps independentes para KDE Plasma 6",
     heroTitle: "Apps nativos que se sentem em casa no KDE Plasma",
-    heroLead: "Feitos com C++20, Qt 6 e Kirigami. Seguem o seu tema Breeze, falam inglês e português e guardam os seus dados no seu computador.",
+    heroLead: "Feitos com Qt 6 e Kirigami. Seguem o seu tema Breeze, falam português e, na maioria, inglês também, e guardam os seus dados no seu computador.",
     ctaApps: "Ver os apps",
     ctaGithub: "Perfil no GitHub",
     chipLang: "English & Português",
@@ -38,13 +39,18 @@
     zoomHint: "Clique para ampliar",
     appsEyebrow: "Apps publicados",
     appsTitle: "Escolha um app",
-    appsSub: "Cada um tem o próprio site, downloads nas releases e código no GitHub.",
+    appsSub: "Cada um tem o próprio site, instruções de instalação e código no GitHub.",
     ktuneSub: "Armazenamento & desempenho · v1.2.0",
     ktuneDesc: "Libere espaço, ajuste o desempenho e corrija o que deixa o Plasma lento. Limpeza segura que pode ser simulada antes, duplicatas conferidas, processos ao vivo, ajustes reversíveis e diagnóstico.",
     ktuneChip1: "Uso gratuito",
     ktasksSub: "Tarefas & produtividade · v1.1.6",
     ktasksDesc: "Tarefas, matriz de Eisenhower, Pomodoro, rotina e diário criptografado. Offline-first, com sincronização opcional com Nextcloud via CalDAV.",
     ktasksChip1: "Código aberto · GPL-3.0",
+    keplerSub: "Assistente de voz & texto · Linux",
+    keplerDesc: "Fale ou digite em português e receba respostas em texto e em voz. Abre programas, lê documentos, pesquisa na web e controla o sistema, com uma IA que roda no seu computador. Sem placa de vídeo e sem conta.",
+    keplerChip1: "Livre para uso pessoal",
+    keplerChip2: "Terminal · Plasma · KRunner",
+    btnInstall: "Instalar",
     btnWebsite: "Site",
     btnDownload: "Baixar",
     aboutEyebrow: "Sobre",

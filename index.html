@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MarleyS439 — Apps for KDE Plasma 6</title>
-  <meta name="description" content="Native apps for KDE Plasma 6, built with Qt 6 and Kirigami: KTune, a storage and performance optimizer, and KTasks, a task, priority matrix and Pomodoro manager." />
+  <meta name="description" content="Apps for Linux and KDE Plasma 6: KTune, a storage and performance optimizer, KTasks, a task, priority matrix and Pomodoro manager, and Kepler, a local voice and text assistant." />
   <link rel="canonical" href="https://marleys439.github.io/" />
   <meta name="theme-color" content="#1d99f3" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1e20" />
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="MarleyS439" />
   <meta property="og:url" content="https://marleys439.github.io/" />
   <meta property="og:title" content="Apps for KDE Plasma 6 by MarleyS439" />
-  <meta property="og:description" content="KTune and KTasks: native Qt 6 / Kirigami apps for KDE Plasma 6." />
+  <meta property="og:description" content="KTune, KTasks and Kepler: apps for Linux and KDE Plasma 6." />
   <meta property="og:image" content="https://marleys439.github.io/assets/ktune-overview.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -34,6 +34,7 @@
         <a href="#apps" data-i18n="navApps">Apps</a>
         <a href="https://marleys439.github.io/ktune/">KTune</a>
         <a href="https://marleys439.github.io/ktasks/">KTasks</a>
+        <a href="https://marleys439.github.io/kepler/">Kepler</a>
         <a href="#about" data-i18n="navAbout">About</a>
       </nav>
 
@@ -72,7 +73,7 @@
           </div>
           <h1 data-i18n="heroTitle">Native desktop apps that feel at home in KDE Plasma</h1>
           <p class="hero-lead" data-i18n="heroLead">
-            Built with C++20, Qt 6 and Kirigami. They follow your Breeze theme, speak English and Portuguese, and keep your data on your computer.
+            Built with Qt 6 and Kirigami. They follow your Breeze theme, speak Portuguese and, for most of them, English too, and keep your data on your computer.
           </p>
 
           <div class="hero-cta">
@@ -105,6 +106,7 @@
             <div class="titlebar-tabs" role="tablist" aria-label="Apps">
               <button type="button" role="tab" aria-selected="true" class="win-tab active" data-screen="ktune">KTune</button>
               <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="ktasks">KTasks</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="kepler">Kepler</button>
             </div>
             <div class="titlebar-buttons" aria-hidden="true">
               <span class="win-ctl win-min"></span>
@@ -129,7 +131,7 @@
         <div class="section-head">
           <span class="section-eyebrow" data-i18n="appsEyebrow">Published apps</span>
           <h2 data-i18n="appsTitle">Pick an app</h2>
-          <p data-i18n="appsSub">Each one has its own website, release downloads and source code on GitHub.</p>
+          <p data-i18n="appsSub">Each one has its own website, install instructions and source code on GitHub.</p>
         </div>
 
         <div class="apps-grid">
@@ -196,6 +198,37 @@
               <a href="https://github.com/MarleyS439/ktasks" class="breeze-btn breeze-btn-ghost">GitHub</a>
             </div>
           </article>
+          <article class="breeze-card accent-purple app-card">
+            <div class="card-header">
+              <img src="assets/kepler.svg" alt="" />
+              <div>
+                <h3>Kepler</h3>
+                <span class="card-sub" data-i18n="keplerSub">Voice &amp; text assistant · Linux</span>
+              </div>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/kepler.svg" alt="" width="16" height="16" /><span class="titlebar-text">Kepler</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="assets/kepler-chat" data-dark="1" src="assets/kepler-chat.png" width="1152" height="720" loading="lazy" alt="Kepler window with instant answers and a reply from the local model" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <p data-i18n="keplerDesc">Talk or type in Brazilian Portuguese and get answers in text and voice. Opens apps, reads documents, searches the web and controls the system, with AI that runs on your computer. No GPU, no account.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="keplerChip1">Free for personal use</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="keplerChip2">Terminal · Plasma · KRunner</span></li>
+            </ul>
+            <div class="app-links">
+              <a href="https://marleys439.github.io/kepler/" class="breeze-btn breeze-btn-primary" data-i18n="btnWebsite">Website</a>
+              <a href="https://marleys439.github.io/kepler/#install" class="breeze-btn breeze-btn-secondary" data-i18n="btnInstall">Install</a>
+              <a href="https://github.com/MarleyS439/kepler" class="breeze-btn breeze-btn-ghost">GitHub</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -236,6 +269,7 @@
       <div class="footer-links">
         <a href="https://marleys439.github.io/ktune/">KTune</a>
         <a href="https://marleys439.github.io/ktasks/">KTasks</a>
+        <a href="https://marleys439.github.io/kepler/">Kepler</a>
         <a href="https://github.com/MarleyS439" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
       <p class="footer-note" data-i18n="footNote">Independent projects, not made by KDE. KDE® and Plasma® are trademarks of KDE e.V.</p>
