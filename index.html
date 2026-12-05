@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MarleyS439 — Apps for KDE Plasma 6</title>
-  <meta name="description" content="Apps for Linux and KDE Plasma 6: KTune, a storage and performance optimizer, KTasks, a task, priority matrix and Pomodoro manager, and Kepler, a local voice and text assistant." />
+  <meta name="description" content="Apps for Linux and KDE Plasma 6: KTune, KTasks, Kepler, Koin, KChat, KLLM, KRest, KDock and KSharePreview. Native, local-first and free to use." />
   <link rel="canonical" href="https://marleys439.github.io/" />
   <meta name="theme-color" content="#1d99f3" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1e20" />
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="MarleyS439" />
   <meta property="og:url" content="https://marleys439.github.io/" />
   <meta property="og:title" content="Apps for KDE Plasma 6 by MarleyS439" />
-  <meta property="og:description" content="KTune, KTasks and Kepler: apps for Linux and KDE Plasma 6." />
+  <meta property="og:description" content="Nine native apps for Linux and KDE Plasma 6, local-first and free to use." />
   <meta property="og:image" content="https://marleys439.github.io/assets/ktune-overview.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -227,6 +227,76 @@
               <a href="https://github.com/MarleyS439/kepler" class="breeze-btn breeze-btn-ghost">GitHub</a>
             </div>
           </article>
+          <article class="breeze-card accent-green app-card" data-app="koin">
+            <div class="card-header">
+              <img src="assets/koin.svg" alt="" />
+              <div>
+                <h3>Koin</h3>
+                <span class="card-sub" data-i18n="koinSub">Personal finance · v0.3.0</span>
+              </div>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/koin.svg" alt="" width="16" height="16" /><span class="titlebar-text">Koin</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="assets/koin-shot" data-dark="1" src="assets/koin-shot.png" width="1152" height="720" loading="lazy" alt="Koin financial summary with wallets and monthly income and expenses, fictional data" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <p data-i18n="koinDesc">Wallets, transactions, budgets, scheduled payments and savings vaults in a local file, with charts, a monthly calendar and a cash-flow forecast. CSV, XLSX and PDF reports, Oinkoin-format backups and local AI advice.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="chipFree">Free to use</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="koinChip2">Budgets · Forecasts · Reports</span></li>
+            </ul>
+            <div class="code-wrap app-install">
+              <pre><code id="cmd-koin">curl -fsSL https://raw.githubusercontent.com/MarleyS439/koin/main/install.sh | bash</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-koin" data-i18n="btnCopy">Copy</button>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/MarleyS439/koin#readme" class="breeze-btn breeze-btn-primary" data-i18n="btnDetails">Read more</a>
+              <a href="https://github.com/MarleyS439/koin/releases/latest" class="breeze-btn breeze-btn-secondary" data-i18n="btnReleases">Releases</a>
+              <a href="https://github.com/MarleyS439/koin" class="breeze-btn breeze-btn-ghost">GitHub</a>
+            </div>
+          </article>
+          <article class="breeze-card accent-blue app-card" data-app="kchat">
+            <div class="card-header">
+              <img src="assets/kchat.svg" alt="" />
+              <div>
+                <h3>KChat</h3>
+                <span class="card-sub" data-i18n="kchatSub">Bluetooth mesh chat · v1.3.0</span>
+              </div>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/kchat.svg" alt="" width="16" height="16" /><span class="titlebar-text">KChat</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="assets/kchat-shot" data-dark="1" src="assets/kchat-shot.png" width="1152" height="720" loading="lazy" alt="KChat #mesh channel with messages, a photo and a voice message from people nearby" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <p data-i18n="kchatDesc">Chat with people nearby over Bluetooth, with no internet or account: a public #mesh channel and end-to-end encrypted private chats, compatible with the BitChat apps. Also regional Nostr channels picked on a 3D globe.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="chipFree">Free to use</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="kchatChip2">Bluetooth · Nostr · Terminal</span></li>
+            </ul>
+            <div class="code-wrap app-install">
+              <pre><code id="cmd-kchat">curl -fsSL https://raw.githubusercontent.com/MarleyS439/kchat/main/install.sh | bash</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-kchat" data-i18n="btnCopy">Copy</button>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/MarleyS439/kchat#readme" class="breeze-btn breeze-btn-primary" data-i18n="btnDetails">Read more</a>
+              <a href="https://github.com/MarleyS439/kchat/releases/latest" class="breeze-btn breeze-btn-secondary" data-i18n="btnReleases">Releases</a>
+              <a href="https://github.com/MarleyS439/kchat" class="breeze-btn breeze-btn-ghost">GitHub</a>
+            </div>
+          </article>
           <article class="breeze-card accent-indigo app-card" data-app="kllm">
             <div class="card-header">
               <img src="assets/kllm.svg" alt="" />
@@ -297,6 +367,41 @@
               <a href="https://github.com/MarleyS439/krest" class="breeze-btn breeze-btn-ghost">GitHub</a>
             </div>
           </article>
+          <article class="breeze-card accent-purple app-card" data-app="kdock">
+            <div class="card-header">
+              <img src="assets/kdock.svg" alt="" />
+              <div>
+                <h3>KDock</h3>
+                <span class="card-sub" data-i18n="kdockSub">Docker manager · v1.0.0</span>
+              </div>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/kdock.svg" alt="" width="16" height="16" /><span class="titlebar-text">KDock</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="assets/kdock-shot" data-dark="1" src="assets/kdock-shot.png" width="1152" height="720" loading="lazy" alt="KDock container list with sample nginx, postgres and redis containers" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <p data-i18n="kdockDesc">Manage the Docker engine on your computer: start, stop and remove containers, follow live logs and see CPU and memory use. Pull and run images, clean up volumes, networks and unused data, with a tray icon.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="chipFree">Free to use</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="kdockChip2">Arch package · Qt 6 / Kirigami</span></li>
+            </ul>
+            <div class="code-wrap app-install">
+              <pre><code id="cmd-kdock">curl -fsSL https://raw.githubusercontent.com/MarleyS439/kdock/main/install.sh | bash</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-kdock" data-i18n="btnCopy">Copy</button>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/MarleyS439/kdock#readme" class="breeze-btn breeze-btn-primary" data-i18n="btnDetails">Read more</a>
+              <a href="https://github.com/MarleyS439/kdock/releases/latest" class="breeze-btn breeze-btn-secondary" data-i18n="btnReleases">Releases</a>
+              <a href="https://github.com/MarleyS439/kdock" class="breeze-btn breeze-btn-ghost">GitHub</a>
+            </div>
+          </article>
           <article class="breeze-card accent-teal app-card" data-app="ksharepreview">
             <div class="card-header">
               <img src="assets/ksharepreview.svg" alt="" />
@@ -348,7 +453,7 @@
         <div class="pillars-grid">
           <div class="pillar-card">
             <h3 data-i18n="p1Title">Native to Plasma</h3>
-            <p data-i18n="p1Desc">Kirigami interfaces that follow your Breeze color scheme, fonts and icons, on Wayland and X11.</p>
+            <p data-i18n="p1Desc">Qt 6 and Kirigami interfaces that follow your Breeze color scheme, fonts and icons, on Wayland and X11.</p>
           </div>
           <div class="pillar-card">
             <h3 data-i18n="p2Title">Your Data Stays Yours</h3>
