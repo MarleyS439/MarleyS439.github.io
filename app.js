@@ -50,7 +50,23 @@
     keplerDesc: "Fale ou digite em português e receba respostas em texto e em voz. Abre programas, lê documentos, pesquisa na web e controla o sistema, com uma IA que roda no seu computador. Sem placa de vídeo e sem conta.",
     keplerChip1: "Livre para uso pessoal",
     keplerChip2: "Terminal · Plasma · KRunner",
+    kllmSub: "Chat com IA local · v1.0.0",
+    kllmDesc: "Converse com modelos de IA que rodam no seu próprio computador, pelo Ollama ou por um llamafile. Respostas em streaming, código destacado que se copia com um clique e perfis de prompt prontos. Sem conta e sem nuvem.",
+    kllmChip2: "Ollama · llamafile",
+    krestSub: "Cliente de API HTTP/REST · v1.0.0",
+    krestDesc: "Crie, envie e organize requisições HTTP em coleções, com ambientes e {{variáveis}}, numa interface que segue o tema do seu Plasma. Importa e exporta Bruno, Postman e OpenAPI.",
+    krestChip2: "Bruno · Postman · OpenAPI",
+    ksharepreviewSub: "Prévia de links compartilhados · v0.2.0",
+    ksharepreviewDesc: "Veja como qualquer link vai aparecer ao ser compartilhado. Lê metadados OpenGraph, Twitter/X Card e HTML, mostra a prévia dos cards usados por X, Discord e WhatsApp e lista todos os banners e ícones com o tamanho.",
+    ksharepreviewChip2: "OpenGraph · Twitter Cards",
     btnInstall: "Instalar",
+    chipFree: "Uso gratuito",
+    btnCopy: "Copiar",
+    btnCopied: "Copiado",
+    btnDetails: "Saiba mais",
+    btnReleases: "Versões",
+    navRepos: "Repositórios",
+    footAll: "Todos os apps",
     btnWebsite: "Site",
     btnDownload: "Baixar",
     aboutEyebrow: "Sobre",
@@ -135,6 +151,19 @@
       windowTitle.textContent = screen.title;
       windowIcon.src = screen.icon;
       syncShots();
+    });
+  });
+
+  document.querySelectorAll(".copy-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const code = document.getElementById(btn.getAttribute("data-copy"));
+      if (!code || !navigator.clipboard) return;
+      navigator.clipboard.writeText(code.textContent.trim()).then(() => {
+        btn.textContent = currentLang === "pt" ? pt.btnCopied : "Copied";
+        setTimeout(() => {
+          btn.textContent = strings[currentLang].btnCopy || "Copy";
+        }, 1600);
+      });
     });
   });
 

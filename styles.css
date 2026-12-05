@@ -927,3 +927,25 @@ code {
   padding: 0 16px;
   font-size: 0.92rem;
 }
+
+.app-install {
+  margin-top: 4px;
+}
+
+.app-install pre {
+  padding: 10px 84px 10px 12px;
+  overflow: hidden;
+}
+
+.app-install pre code {
+  display: block;
+  font-size: 0.74rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-install .copy-btn {
+  top: 50%;
+  transform: translateY(-50%);
+}
