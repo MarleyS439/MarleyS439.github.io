@@ -1,149 +1,253 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="auto" data-lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MarleyS439 · Apps for KDE Plasma</title>
-  <meta name="description" content="Native apps for KDE Plasma 6, built with Qt 6 and Kirigami: KTune, a storage and performance optimizer, and KTasks, a task, priority matrix and Pomodoro manager.">
-  <meta name="theme-color" content="#1d99f3">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="canonical" href="https://marleys439.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Apps for KDE Plasma by MarleyS439">
-  <meta property="og:description" content="KTune and KTasks: native Qt 6 / Kirigami apps for KDE Plasma 6.">
-  <meta property="og:url" content="https://marleys439.github.io/">
-  <meta property="og:image" content="https://marleys439.github.io/assets/ktune-overview.webp">
-  <link rel="stylesheet" href="style.css">
-  <style>
-    .hero.hub { padding: 84px 0 56px; }
-    .hero.hub h1 { font-size: clamp(36px, 5.5vw, 54px); }
-    .hero.hub .mark { width: 72px; height: 72px; margin: 0 auto 20px; }
-    .pill-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
-    .about { max-width: 760px; margin: 0 auto; text-align: center; color: var(--muted); }
-    .about h2 { color: var(--text); font-size: clamp(24px, 3.4vw, 32px); margin: 0 0 12px; }
-    .feature-list { margin: 0; padding-left: 20px; color: var(--muted); font-size: 15.5px; }
-    .feature-list li { margin: 2px 0; }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MarleyS439 — Apps for KDE Plasma 6</title>
+  <meta name="description" content="Native apps for KDE Plasma 6, built with Qt 6 and Kirigami: KTune, a storage and performance optimizer, and KTasks, a task, priority matrix and Pomodoro manager." />
+  <link rel="canonical" href="https://marleys439.github.io/" />
+  <meta name="theme-color" content="#1d99f3" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1e20" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MarleyS439" />
+  <meta property="og:url" content="https://marleys439.github.io/" />
+  <meta property="og:title" content="Apps for KDE Plasma 6 by MarleyS439" />
+  <meta property="og:description" content="KTune and KTasks: native Qt 6 / Kirigami apps for KDE Plasma 6." />
+  <meta property="og:image" content="https://marleys439.github.io/assets/ktune-overview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="#top"><img src="favicon.svg" alt="">MarleyS439</a>
-      <nav class="nav" aria-label="Main">
-        <a href="#apps">Apps</a>
-        <a class="optional" href="#about">About</a>
-        <a href="https://github.com/MarleyS439">GitHub</a>
+  <!-- Plasma Top Panel -->
+  <header class="plasma-panel" role="banner">
+    <div class="container panel-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <img src="favicon.svg" alt="" width="28" height="28" class="brand-icon" />
+        <span class="brand-name">MarleyS439</span>
+        <span class="badge-plasma" data-i18n="panelBadge">KDE Plasma 6</span>
+      </a>
+
+      <nav class="panel-nav" aria-label="Primary navigation">
+        <a href="#apps" data-i18n="navApps">Apps</a>
+        <a href="https://marleys439.github.io/ktune/">KTune</a>
+        <a href="https://marleys439.github.io/ktasks/">KTasks</a>
+        <a href="#about" data-i18n="navAbout">About</a>
       </nav>
+
+      <div class="panel-actions">
+        <button id="langToggle" type="button" class="breeze-toolbtn" title="Switch language / Trocar idioma" aria-label="Switch language">
+          <span class="toolbtn-label" id="langLabel">PT</span>
+        </button>
+        <button id="themeToggle" type="button" class="breeze-toolbtn" title="Toggle Breeze Light/Dark" aria-label="Toggle Breeze Light/Dark">
+          <svg id="themeIconSun" class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg id="themeIconMoon" class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+          <span class="toolbtn-label" id="themeLabel">Dark</span>
+        </button>
+        <a href="https://github.com/MarleyS439" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-ghost">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero hub">
-      <div class="wrap">
-        <img class="mark" src="favicon.svg" alt="">
-        <h1>Apps for KDE Plasma</h1>
-        <p class="tagline">Native desktop apps for Plasma 6, built with C++, Qt 6 and Kirigami. They follow your theme, speak your language and keep your data on your computer.</p>
-        <div class="pill-row">
-          <span class="tag blue">KDE Plasma 6</span>
-          <span class="tag blue">Qt 6 · Kirigami</span>
-          <span class="tag">Wayland &amp; X11</span>
-          <span class="tag">English · Português</span>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <img src="favicon.svg" alt="" width="16" height="16" />
+            <span data-i18n="heroKicker">Independent apps for KDE Plasma 6</span>
+          </div>
+          <h1 data-i18n="heroTitle">Native desktop apps that feel at home in KDE Plasma</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Built with C++20, Qt 6 and Kirigami. They follow your Breeze theme, speak English and Portuguese, and keep your data on your computer.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#apps" class="breeze-btn breeze-btn-primary">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+              </svg>
+              <span data-i18n="ctaApps">See the apps</span>
+            </a>
+            <a href="https://github.com/MarleyS439" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-secondary">
+              <span data-i18n="ctaGithub">Profile on GitHub</span>
+            </a>
+          </div>
+
+          <ul class="tech-chips" aria-label="Highlights">
+            <li class="chip"><span class="dot dot-blue"></span> Qt 6 &amp; Kirigami</li>
+            <li class="chip"><span class="dot dot-green"></span> Wayland &amp; X11</li>
+            <li class="chip"><span class="dot dot-purple"></span> <span data-i18n="chipLang">English &amp; Português</span></li>
+            <li class="chip"><span class="dot dot-orange"></span> <span data-i18n="chipLocal">Your data stays local</span></li>
+          </ul>
+        </div>
+
+        <!-- Breeze Window Frame -->
+        <div class="breeze-window" role="region" aria-label="App previews">
+          <div class="breeze-titlebar">
+            <div class="titlebar-left">
+              <img id="windowIcon" src="assets/ktune.svg" alt="" width="18" height="18" />
+              <span class="titlebar-text" id="windowTitle">KTune</span>
+            </div>
+            <div class="titlebar-tabs" role="tablist" aria-label="Apps">
+              <button type="button" role="tab" aria-selected="true" class="win-tab active" data-screen="ktune">KTune</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="ktasks">KTasks</button>
+            </div>
+            <div class="titlebar-buttons" aria-hidden="true">
+              <span class="win-ctl win-min"></span>
+              <span class="win-ctl win-max"></span>
+              <span class="win-ctl win-close"></span>
+            </div>
+          </div>
+
+          <div class="breeze-viewport">
+            <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+              <img id="previewImage" data-shot="assets/ktune-overview" data-dark="1" src="assets/ktune-overview.png" width="1152" height="720" alt="KTune overview" />
+              <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="apps" class="alt">
-      <div class="wrap">
+    <!-- Apps Section -->
+    <section id="apps" class="section section-alt">
+      <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Published apps</span>
-          <h2>Pick an app</h2>
-          <p>Each one has its own page, release downloads and source on GitHub.</p>
+          <span class="section-eyebrow" data-i18n="appsEyebrow">Published apps</span>
+          <h2 data-i18n="appsTitle">Pick an app</h2>
+          <p data-i18n="appsSub">Each one has its own website, release downloads and source code on GitHub.</p>
         </div>
 
-        <div class="apps">
-          <article class="app">
-            <a class="preview" href="https://marleys439.github.io/ktune/" aria-label="KTune website">
-              <picture>
-                <source srcset="assets/ktune-overview-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="assets/ktune-overview.webp" width="960" height="600" alt="KTune overview with health score and what to fix">
-              </picture>
-            </a>
-            <div class="body">
-              <div class="title">
-                <img src="assets/ktune.svg" alt="">
-                <div>
-                  <h3>KTune</h3>
-                  <span class="version">Storage &amp; performance</span>
-                </div>
+        <div class="apps-grid">
+          <article class="breeze-card accent-blue app-card">
+            <div class="card-header">
+              <img src="assets/ktune.svg" alt="" />
+              <div>
+                <h3>KTune</h3>
+                <span class="card-sub" data-i18n="ktuneSub">Storage &amp; performance · v1.2.0</span>
               </div>
-              <p>Free up space, tune performance and fix what slows Plasma down. Every change can be undone, and every cleanup can be simulated first.</p>
-              <ul class="feature-list">
-                <li>Safe cleanup, junk and leftover finder, verified duplicates</li>
-                <li>Live processes, reversible tuning, faster startup</li>
-                <li>Diagnostics for heat, drives, services and packages</li>
-              </ul>
-              <div class="tags">
-                <span class="tag green">Free to use</span>
-                <span class="tag">Arch Linux package</span>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/ktune.svg" alt="" width="16" height="16" /><span class="titlebar-text">KTune</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
               </div>
-              <div class="links">
-                <a class="btn primary small" href="https://marleys439.github.io/ktune/">Website</a>
-                <a class="btn small" href="https://github.com/MarleyS439/ktune/releases/latest">Download</a>
-                <a class="btn small" href="https://github.com/MarleyS439/ktune">Source</a>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="assets/ktune-overview" data-dark="1" src="assets/ktune-overview.png" width="1152" height="720" loading="lazy" alt="KTune overview with health score and what to fix" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
               </div>
+            </div>
+            <p data-i18n="ktuneDesc">Free up space, tune performance and fix what slows Plasma down. Safe cleanup you can simulate first, verified duplicates, live processes, reversible tuning and diagnostics.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="ktuneChip1">Free to use</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> Arch Linux / CachyOS</li>
+            </ul>
+            <div class="app-links">
+              <a href="https://marleys439.github.io/ktune/" class="breeze-btn breeze-btn-primary" data-i18n="btnWebsite">Website</a>
+              <a href="https://github.com/MarleyS439/ktune/releases/latest" class="breeze-btn breeze-btn-secondary" data-i18n="btnDownload">Download</a>
+              <a href="https://github.com/MarleyS439/ktune" class="breeze-btn breeze-btn-ghost">GitHub</a>
             </div>
           </article>
 
-          <article class="app">
-            <a class="preview" href="https://marleys439.github.io/ktasks/" aria-label="KTasks website">
-              <img src="assets/ktasks-summary.webp" width="960" height="600" alt="KTasks summary dashboard with today's tasks, streak and weather">
-            </a>
-            <div class="body">
-              <div class="title">
-                <img src="assets/ktasks.svg" alt="">
-                <div>
-                  <h3>KTasks</h3>
-                  <span class="version">Tasks &amp; productivity</span>
-                </div>
+          <article class="breeze-card accent-green app-card">
+            <div class="card-header">
+              <img src="assets/ktasks.svg" alt="" />
+              <div>
+                <h3>KTasks</h3>
+                <span class="card-sub" data-i18n="ktasksSub">Tasks &amp; productivity · v1.1.6</span>
               </div>
-              <p>Tasks, Eisenhower priority matrix, Pomodoro, routines and a journal. Offline first, with optional Nextcloud sync over CalDAV.</p>
-              <ul class="feature-list">
-                <li>Subtasks, tags, recurrence and reminders</li>
-                <li>Priority matrix, focus timer and daily routine</li>
-                <li>Nextcloud Tasks, Calendar and Notes sync</li>
-              </ul>
-              <div class="tags">
-                <span class="tag green">Open source · GPL-3.0</span>
-                <span class="tag">Flatpak · Arch · Windows</span>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/ktasks.svg" alt="" width="16" height="16" /><span class="titlebar-text">KTasks</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
               </div>
-              <div class="links">
-                <a class="btn primary small" href="https://marleys439.github.io/ktasks/">Website</a>
-                <a class="btn small" href="https://github.com/MarleyS439/ktasks/releases/latest">Download</a>
-                <a class="btn small" href="https://github.com/MarleyS439/ktasks">Source</a>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img src="assets/ktasks-summary.png" width="1152" height="720" loading="lazy" alt="KTasks summary dashboard" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
               </div>
+            </div>
+            <p data-i18n="ktasksDesc">Tasks, Eisenhower priority matrix, Pomodoro, routines and an encrypted journal. Offline first, with optional Nextcloud sync over CalDAV.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="ktasksChip1">Open source · GPL-3.0</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> Flatpak · Arch · Windows</li>
+            </ul>
+            <div class="app-links">
+              <a href="https://marleys439.github.io/ktasks/" class="breeze-btn breeze-btn-primary" data-i18n="btnWebsite">Website</a>
+              <a href="https://github.com/MarleyS439/ktasks/releases/latest" class="breeze-btn breeze-btn-secondary" data-i18n="btnDownload">Download</a>
+              <a href="https://github.com/MarleyS439/ktasks" class="breeze-btn breeze-btn-ghost">GitHub</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="about">
-      <div class="wrap about">
-        <h2>About</h2>
-        <p>These are independent community projects, not official KDE software. Found a bug or have an idea? Open an issue on the app's GitHub page.</p>
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="aboutEyebrow">About</span>
+          <h2 data-i18n="aboutTitle">Made for Plasma, by a Plasma user</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3 data-i18n="p1Title">Native to Plasma</h3>
+            <p data-i18n="p1Desc">Kirigami interfaces that follow your Breeze color scheme, fonts and icons, on Wayland and X11.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p2Title">Your Data Stays Yours</h3>
+            <p data-i18n="p2Desc">No accounts and no telemetry. Everything runs and is stored on your computer; sync is always optional.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p3Title">Bugs and Ideas Welcome</h3>
+            <p data-i18n="p3Desc">These are independent community projects. Found a problem or have an idea? Open an issue on the app's GitHub page.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© 2026 MarleyS439 · KDE® and Plasma® are trademarks of KDE e.V.</span>
-      <nav aria-label="Footer">
+  <!-- Footer -->
+  <footer class="plasma-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="favicon.svg" alt="" width="24" height="24" />
+        <span><strong>MarleyS439</strong> · &copy; 2026</span>
+      </div>
+      <div class="footer-links">
         <a href="https://marleys439.github.io/ktune/">KTune</a>
         <a href="https://marleys439.github.io/ktasks/">KTasks</a>
-        <a href="https://github.com/MarleyS439">GitHub</a>
-      </nav>
+        <a href="https://github.com/MarleyS439" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <p class="footer-note" data-i18n="footNote">Independent projects, not made by KDE. KDE® and Plasma® are trademarks of KDE e.V.</p>
     </div>
   </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged screenshot">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>

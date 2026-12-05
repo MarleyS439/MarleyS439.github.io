@@ -1,0 +1,158 @@
+(function () {
+  const root = document.documentElement;
+  const themeBtn = document.getElementById("themeToggle");
+  const themeLabel = document.getElementById("themeLabel");
+  const sunIcon = document.getElementById("themeIconSun");
+  const moonIcon = document.getElementById("themeIconMoon");
+  const langBtn = document.getElementById("langToggle");
+  const langLabel = document.getElementById("langLabel");
+
+  const previewImg = document.getElementById("previewImage");
+  const windowTitle = document.getElementById("windowTitle");
+  const windowIcon = document.getElementById("windowIcon");
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxClose = document.getElementById("lightboxClose");
+
+  const screens = {
+    ktune: { title: "KTune", icon: "assets/ktune.svg", shot: "assets/ktune-overview", dark: true },
+    ktasks: { title: "KTasks", icon: "assets/ktasks.svg", shot: "assets/ktasks-summary", dark: false }
+  };
+
+  const labels = {
+    en: { themeLight: "Light", themeDark: "Dark" },
+    pt: { themeLight: "Claro", themeDark: "Escuro" }
+  };
+
+  const pt = {
+    panelBadge: "KDE Plasma 6",
+    navApps: "Apps",
+    navAbout: "Sobre",
+    heroKicker: "Apps independentes para KDE Plasma 6",
+    heroTitle: "Apps nativos que se sentem em casa no KDE Plasma",
+    heroLead: "Feitos com C++20, Qt 6 e Kirigami. Seguem o seu tema Breeze, falam inglês e português e guardam os seus dados no seu computador.",
+    ctaApps: "Ver os apps",
+    ctaGithub: "Perfil no GitHub",
+    chipLang: "English & Português",
+    chipLocal: "Seus dados ficam no PC",
+    zoomHint: "Clique para ampliar",
+    appsEyebrow: "Apps publicados",
+    appsTitle: "Escolha um app",
+    appsSub: "Cada um tem o próprio site, downloads nas releases e código no GitHub.",
+    ktuneSub: "Armazenamento & desempenho · v1.2.0",
+    ktuneDesc: "Libere espaço, ajuste o desempenho e corrija o que deixa o Plasma lento. Limpeza segura que pode ser simulada antes, duplicatas conferidas, processos ao vivo, ajustes reversíveis e diagnóstico.",
+    ktuneChip1: "Uso gratuito",
+    ktasksSub: "Tarefas & produtividade · v1.1.6",
+    ktasksDesc: "Tarefas, matriz de Eisenhower, Pomodoro, rotina e diário criptografado. Offline-first, com sincronização opcional com Nextcloud via CalDAV.",
+    ktasksChip1: "Código aberto · GPL-3.0",
+    btnWebsite: "Site",
+    btnDownload: "Baixar",
+    aboutEyebrow: "Sobre",
+    aboutTitle: "Feitos para o Plasma, por quem usa o Plasma",
+    p1Title: "Nativos do Plasma",
+    p1Desc: "Interfaces Kirigami que seguem o seu esquema de cores Breeze, fontes e ícones, em Wayland e X11.",
+    p2Title: "Seus Dados São Seus",
+    p2Desc: "Sem contas e sem telemetria. Tudo roda e fica guardado no seu computador; a sincronização é sempre opcional.",
+    p3Title: "Bugs e Ideias São Bem-vindos",
+    p3Desc: "São projetos comunitários independentes. Achou um problema ou tem uma ideia? Abra uma issue na página do app no GitHub.",
+    footNote: "Projetos independentes, não feitos pelo KDE. KDE® e Plasma® são marcas registradas da KDE e.V."
+  };
+
+  const en = {};
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    en[el.getAttribute("data-i18n")] = el.textContent.trim();
+  });
+  const strings = { en: en, pt: pt };
+  let currentLang = "en";
+
+  function resolvedDark() {
+    const mode = root.getAttribute("data-theme");
+    if (mode === "dark") return true;
+    if (mode === "light") return false;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  function syncShots() {
+    const dark = resolvedDark();
+    document.querySelectorAll("img[data-shot]").forEach((img) => {
+      const hasDark = img.getAttribute("data-dark") === "1";
+      const src = img.getAttribute("data-shot") + (dark && hasDark ? "-dark" : "") + ".png";
+      if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+    });
+  }
+
+  function syncThemeUI() {
+    const isDark = resolvedDark();
+    sunIcon.style.display = isDark ? "block" : "none";
+    moonIcon.style.display = isDark ? "none" : "block";
+    themeLabel.textContent = isDark ? labels[currentLang].themeLight : labels[currentLang].themeDark;
+    syncShots();
+  }
+
+  function applyLang(lang) {
+    currentLang = lang;
+    root.setAttribute("data-lang", lang);
+    root.lang = lang === "pt" ? "pt-BR" : "en";
+    langLabel.textContent = lang === "pt" ? "EN" : "PT";
+    const dict = strings[lang];
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+    syncThemeUI();
+  }
+
+  themeBtn.addEventListener("click", () => {
+    root.setAttribute("data-theme", resolvedDark() ? "light" : "dark");
+    syncThemeUI();
+  });
+
+  if (window.matchMedia) {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncThemeUI);
+  }
+
+  langBtn.addEventListener("click", () => {
+    applyLang(currentLang === "pt" ? "en" : "pt");
+  });
+
+  document.querySelectorAll(".win-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const screen = screens[btn.getAttribute("data-screen")];
+      document.querySelectorAll(".win-tab").forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      previewImg.setAttribute("data-shot", screen.shot);
+      previewImg.setAttribute("data-dark", screen.dark ? "1" : "0");
+      previewImg.alt = screen.title;
+      windowTitle.textContent = screen.title;
+      windowIcon.src = screen.icon;
+      syncShots();
+    });
+  });
+
+  document.querySelectorAll(".viewport-zoom").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const img = btn.querySelector("img");
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.hidden = false;
+    });
+  });
+
+  lightboxClose.addEventListener("click", () => {
+    lightbox.hidden = true;
+  });
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) lightbox.hidden = true;
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !lightbox.hidden) lightbox.hidden = true;
+  });
+
+  const preferred = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+  applyLang(preferred.toLowerCase().startsWith("pt") ? "pt" : "en");
+})();
