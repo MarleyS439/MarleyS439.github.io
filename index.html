@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarleyS439 · Apps for KDE Plasma</title>
+  <meta name="description" content="Native apps for KDE Plasma 6, built with Qt 6 and Kirigami: KTune, a storage and performance optimizer, and KTasks, a task, priority matrix and Pomodoro manager.">
+  <meta name="theme-color" content="#1d99f3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marleys439.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Apps for KDE Plasma by MarleyS439">
+  <meta property="og:description" content="KTune and KTasks: native Qt 6 / Kirigami apps for KDE Plasma 6.">
+  <meta property="og:url" content="https://marleys439.github.io/">
+  <meta property="og:image" content="https://marleys439.github.io/assets/ktune-overview.webp">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero.hub { padding: 84px 0 56px; }
+    .hero.hub h1 { font-size: clamp(36px, 5.5vw, 54px); }
+    .hero.hub .mark { width: 72px; height: 72px; margin: 0 auto 20px; }
+    .pill-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+    .about { max-width: 760px; margin: 0 auto; text-align: center; color: var(--muted); }
+    .about h2 { color: var(--text); font-size: clamp(24px, 3.4vw, 32px); margin: 0 0 12px; }
+    .feature-list { margin: 0; padding-left: 20px; color: var(--muted); font-size: 15.5px; }
+    .feature-list li { margin: 2px 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="favicon.svg" alt="">MarleyS439</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#apps">Apps</a>
+        <a class="optional" href="#about">About</a>
+        <a href="https://github.com/MarleyS439">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero hub">
+      <div class="wrap">
+        <img class="mark" src="favicon.svg" alt="">
+        <h1>Apps for KDE Plasma</h1>
+        <p class="tagline">Native desktop apps for Plasma 6, built with C++, Qt 6 and Kirigami. They follow your theme, speak your language and keep your data on your computer.</p>
+        <div class="pill-row">
+          <span class="tag blue">KDE Plasma 6</span>
+          <span class="tag blue">Qt 6 · Kirigami</span>
+          <span class="tag">Wayland &amp; X11</span>
+          <span class="tag">English · Português</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Published apps</span>
+          <h2>Pick an app</h2>
+          <p>Each one has its own page, release downloads and source on GitHub.</p>
+        </div>
+
+        <div class="apps">
+          <article class="app">
+            <a class="preview" href="https://marleys439.github.io/ktune/" aria-label="KTune website">
+              <picture>
+                <source srcset="assets/ktune-overview-dark.webp" media="(prefers-color-scheme: dark)">
+                <img src="assets/ktune-overview.webp" width="960" height="600" alt="KTune overview with health score and what to fix">
+              </picture>
+            </a>
+            <div class="body">
+              <div class="title">
+                <img src="assets/ktune.svg" alt="">
+                <div>
+                  <h3>KTune</h3>
+                  <span class="version">Storage &amp; performance</span>
+                </div>
+              </div>
+              <p>Free up space, tune performance and fix what slows Plasma down. Every change can be undone, and every cleanup can be simulated first.</p>
+              <ul class="feature-list">
+                <li>Safe cleanup, junk and leftover finder, verified duplicates</li>
+                <li>Live processes, reversible tuning, faster startup</li>
+                <li>Diagnostics for heat, drives, services and packages</li>
+              </ul>
+              <div class="tags">
+                <span class="tag green">Free to use</span>
+                <span class="tag">Arch Linux package</span>
+              </div>
+              <div class="links">
+                <a class="btn primary small" href="https://marleys439.github.io/ktune/">Website</a>
+                <a class="btn small" href="https://github.com/MarleyS439/ktune/releases/latest">Download</a>
+                <a class="btn small" href="https://github.com/MarleyS439/ktune">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app">
+            <a class="preview" href="https://github.com/MarleyS439/ktasks" aria-label="KTasks on GitHub">
+              <img src="assets/ktasks-summary.webp" width="960" height="600" alt="KTasks summary dashboard with today's tasks, streak and weather">
+            </a>
+            <div class="body">
+              <div class="title">
+                <img src="assets/ktasks.svg" alt="">
+                <div>
+                  <h3>KTasks</h3>
+                  <span class="version">Tasks &amp; productivity</span>
+                </div>
+              </div>
+              <p>Tasks, Eisenhower priority matrix, Pomodoro, routines and a journal. Offline first, with optional Nextcloud sync over CalDAV.</p>
+              <ul class="feature-list">
+                <li>Subtasks, tags, recurrence and reminders</li>
+                <li>Priority matrix, focus timer and daily routine</li>
+                <li>Nextcloud Tasks, Calendar and Notes sync</li>
+              </ul>
+              <div class="tags">
+                <span class="tag green">Open source · GPL-3.0</span>
+                <span class="tag">Flatpak · Arch · Windows</span>
+              </div>
+              <div class="links">
+                <a class="btn primary small" href="https://github.com/MarleyS439/ktasks#readme">Details</a>
+                <a class="btn small" href="https://github.com/MarleyS439/ktasks/releases/latest">Download</a>
+                <a class="btn small" href="https://github.com/MarleyS439/ktasks">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <h2>About</h2>
+        <p>These are independent community projects, not official KDE software. Found a bug or have an idea? Open an issue on the app's GitHub page.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 MarleyS439 · KDE® and Plasma® are trademarks of KDE e.V.</span>
+      <nav aria-label="Footer">
+        <a href="https://marleys439.github.io/ktune/">KTune</a>
+        <a href="https://github.com/MarleyS439/ktasks">KTasks</a>
+        <a href="https://github.com/MarleyS439">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
