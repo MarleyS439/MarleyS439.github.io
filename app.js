@@ -16,7 +16,7 @@
 
   const screens = {
     ktune: { title: "KTune", icon: "assets/ktune.svg", shot: "assets/ktune-overview", dark: true },
-    ktasks: { title: "KTasks", icon: "assets/ktasks.svg", shot: "assets/ktasks-summary", dark: false },
+    ktasks: { title: "KTasks", icon: "assets/ktasks.svg", shot: "assets/ktasks-summary", dark: true },
     kepler: { title: "Kepler", icon: "assets/kepler.svg", shot: "assets/kepler-chat", dark: true }
   };
 
