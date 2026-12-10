@@ -68,7 +68,7 @@
     kdockSub: "Gerenciador do Docker · v1.0.0",
     kdockDesc: "Gerencie o Docker do seu computador: inicie, pare e remova contêineres, acompanhe os logs ao vivo e veja o uso de CPU e memória. Baixe e execute imagens, limpe volumes, redes e dados sem uso, com ícone na bandeja.",
     kdockChip2: "Pacote Arch · Qt 6 / Kirigami",
-    konstelaSub: "Navegador web · v1.0.29",
+    konstelaSub: "Navegador web · v1.0.30",
     konstelaDesc: "Um navegador web privado para o Plasma, que roda isolado, bloqueia anúncios e rastreadores e guarda suas senhas cifradas. Abas paradas entram em repouso para economizar memória, e downloads, KRunner e KDE Connect já vêm integrados.",
     konstelaChip2: "Pacote Arch · Qt WebEngine / Kirigami",
     btnInstall: "Instalar",
