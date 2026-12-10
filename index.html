@@ -17,7 +17,7 @@
   <meta property="og:image" content="https://marleys439.github.io/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="MarleyS439: native apps for KDE Plasma, with the icons of the nine apps" />
+  <meta property="og:image:alt" content="MarleyS439: native apps for KDE Plasma, with the icons of the apps" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://marleys439.github.io/assets/og-image.png" />
 
@@ -137,6 +137,41 @@
         </div>
 
         <div class="apps-grid">
+          <article class="breeze-card accent-orange app-card" data-app="octano">
+            <div class="card-header">
+              <img src="assets/octano.svg" alt="" />
+              <div>
+                <h3>Octano</h3>
+                <span class="card-sub" data-i18n="octanoSub">Git &amp; GitHub manager · v1.0.0</span>
+              </div>
+            </div>
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="assets/octano.svg" alt="" width="16" height="16" /><span class="titlebar-text">Octano</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="assets/octano-shot" data-dark="1" src="assets/octano-shot.png" width="1152" height="720" loading="lazy" alt="Octano overview showing the branch, HEAD, work-tree state and recent commits" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <p data-i18n="octanoDesc">Manage git and the GitHub CLI in a native Plasma window: overview, staging with per-hunk and per-word diffs, a history graph, branches, tags and stashes, an integrated terminal, three-way conflict resolution and gh integration. Every action is a real git or gh command, with a full log.</p>
+            <ul class="tech-chips">
+              <li class="chip"><span class="dot dot-green"></span> <span data-i18n="octanoChip1">Open source · MIT</span></li>
+              <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="octanoChip2">Python · PySide6 (Qt 6)</span></li>
+            </ul>
+            <div class="code-wrap app-install">
+              <pre><code id="cmd-octano">pipx install git+https://github.com/MarleyS439/octano.git</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-octano" data-i18n="btnCopy">Copy</button>
+            </div>
+            <div class="app-links">
+              <a href="https://marleys439.github.io/octano/" class="breeze-btn breeze-btn-primary" data-i18n="btnWebsite">Website</a>
+              <a href="https://github.com/MarleyS439/octano/releases/latest" class="breeze-btn breeze-btn-secondary" data-i18n="btnReleases">Releases</a>
+              <a href="https://github.com/MarleyS439/octano" class="breeze-btn breeze-btn-ghost">GitHub</a>
+            </div>
+          </article>
           <article class="breeze-card accent-blue app-card">
             <div class="card-header">
               <img src="assets/ktune.svg" alt="" />
