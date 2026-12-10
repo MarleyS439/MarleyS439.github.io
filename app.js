@@ -66,7 +66,7 @@
     kchatDesc: "Converse com quem está por perto via Bluetooth, sem internet nem conta: canal público #mesh e conversas privadas criptografadas de ponta a ponta, compatível com os apps BitChat. Também tem canais regionais do Nostr escolhidos num globo 3D.",
     kchatChip2: "Bluetooth · Nostr · Terminal",
     kdockSub: "Gerenciador do Docker · v1.0.0",
-    kdockDesc: "Gerencie o Docker do seu computador: inicie, pare e remova contêineres, acompanhe os logs ao vivo e veja o uso de CPU e memória. Baixe e execute imagens, limpe volumes, redes e dados sem uso, com ícone na bandeja.",
+    kdockDesc: "Gerencie o Docker do seu computador: inicie, pare e remova contêineres, acompanhe os logs ao vivo e veja o uso de CPU e memória. Gerencie stacks do Docker Compose (up, down, pull e logs agregados), baixe e execute imagens, limpe volumes, redes e dados sem uso, com ícone na bandeja.",
     kdockChip2: "Pacote Arch · Qt 6 / Kirigami",
     konstelaSub: "Navegador web · v1.0.29",
     konstelaDesc: "Um navegador web privado para o Plasma, que roda isolado, bloqueia anúncios e rastreadores e guarda suas senhas cifradas. Abas paradas entram em repouso para economizar memória, e downloads, KRunner e KDE Connect já vêm integrados.",
