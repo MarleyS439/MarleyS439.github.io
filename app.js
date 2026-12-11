@@ -41,7 +41,7 @@
     appsTitle: "Escolha um app",
     appsSub: "Cada um tem o próprio site, instruções de instalação e código no GitHub.",
     octanoSub: "Gerenciador de git & GitHub · v1.0.0",
-    octanoDesc: "Gerencie git e o GitHub CLI numa janela nativa do Plasma: visão geral, preparação com diffs por trecho e por palavra, grafo de histórico, ramos, tags e stashes, terminal embutido, resolução de conflitos em três vias e integração com o gh. Toda ação é um comando git ou gh real, com registro completo.",
+    octanoDesc: "Gerencie git e o GitHub CLI numa janela nativa do Plasma: visão geral com barra de próximo passo, diffs por trecho e por palavra, grafo de histórico, ramos, tags e stashes, terminal ANSI, resolução de conflitos em três vias, integração com o gh e sync multi-repo na bandeja.",
     octanoChip1: "Código aberto · MIT",
     octanoChip2: "Python · PySide6 (Qt 6)",
     ktuneSub: "Armazenamento & desempenho · v1.2.0",

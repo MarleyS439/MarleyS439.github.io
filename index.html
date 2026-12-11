@@ -157,13 +157,13 @@
                 </button>
               </div>
             </div>
-            <p data-i18n="octanoDesc">Manage git and the GitHub CLI in a native Plasma window: overview, staging with per-hunk and per-word diffs, a history graph, branches, tags and stashes, an integrated terminal, three-way conflict resolution and gh integration. Every action is a real git or gh command, with a full log.</p>
+            <p data-i18n="octanoDesc">Manage git and the GitHub CLI in a native Plasma window: overview with next-step bar, per-hunk and per-word diffs, history graph, branches, tags and stashes, ANSI terminal, three-way conflict resolution, gh integration and system tray multi-repo sync.</p>
             <ul class="tech-chips">
               <li class="chip"><span class="dot dot-green"></span> <span data-i18n="octanoChip1">Open source · MIT</span></li>
               <li class="chip"><span class="dot dot-blue"></span> <span data-i18n="octanoChip2">Python · PySide6 (Qt 6)</span></li>
             </ul>
             <div class="code-wrap app-install">
-              <pre><code id="cmd-octano">pipx install git+https://github.com/MarleyS439/octano.git</code></pre>
+              <pre><code id="cmd-octano">pipx install --system-site-packages --pip-args="--no-deps" git+https://github.com/MarleyS439/octano.git</code></pre>
               <button type="button" class="copy-btn" data-copy="cmd-octano" data-i18n="btnCopy">Copy</button>
             </div>
             <div class="app-links">
