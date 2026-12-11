@@ -50,7 +50,7 @@
     ktasksSub: "Tarefas & produtividade · v1.2.2",
     ktasksDesc: "Tarefas, matriz de Eisenhower, Pomodoro, rotina, diário criptografado, subtarefas, etiquetas e recorrência. Offline-first, com sincronização opcional com Nextcloud via CalDAV.",
     ktasksChip1: "Código aberto · GPL-3.0",
-    keplerSub: "Assistente de voz & texto · Linux",
+    keplerSub: "Assistente de voz & texto · v1.1.0",
     keplerDesc: "Fale ou digite em português e receba respostas em texto e em voz. Abre programas, lê documentos, pesquisa na web, desenha gráficos e cenas 3D interativas e controla o sistema, com uma IA que roda no seu computador. Sem placa de vídeo e sem conta.",
     keplerChip1: "Livre para uso pessoal",
     keplerChip2: "Terminal · Plasma · KRunner",
