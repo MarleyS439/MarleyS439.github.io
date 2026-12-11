@@ -2,6 +2,7 @@
 
 Source of <https://marleys439.github.io/>, the home page for my Linux and KDE Plasma apps:
 
+- **Octano** · git and GitHub CLI manager · <https://marleys439.github.io/octano/>
 - **KTune** · storage and performance optimizer · <https://marleys439.github.io/ktune/>
 - **KTasks** · tasks, priority matrix, Pomodoro and journal · <https://marleys439.github.io/ktasks/>
 - **Kepler** · local voice and text assistant for Linux · <https://marleys439.github.io/kepler/>
