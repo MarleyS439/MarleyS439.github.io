@@ -14,7 +14,10 @@
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxClose = document.getElementById("lightboxClose");
 
+  const ASSET_VER = "20270101";
+
   const screens = {
+    konstela: { title: "Konstela", icon: "assets/konstela.svg", shot: "assets/konstela-shot", dark: true },
     ktune: { title: "KTune", icon: "assets/ktune.svg", shot: "assets/ktune-overview", dark: true },
     ktasks: { title: "KTasks", icon: "assets/ktasks.svg", shot: "assets/ktasks-summary", dark: true },
     kepler: { title: "Kepler", icon: "assets/kepler.svg", shot: "assets/kepler-chat", dark: true }
@@ -47,11 +50,11 @@
     ktuneSub: "Armazenamento & desempenho · v1.2.1",
     ktuneDesc: "Libere espaço, ajuste o desempenho e corrija o que deixa o Plasma lento. Limpeza segura que pode ser simulada antes, duplicatas conferidas, processos ao vivo, ajustes reversíveis e diagnóstico.",
     ktuneChip1: "Uso gratuito",
-    ktasksSub: "Tarefas & produtividade · v1.2.2",
+    ktasksSub: "Tarefas & produtividade · v1.3.0",
     ktasksDesc: "Tarefas, matriz de Eisenhower, Pomodoro, rotina, diário criptografado, subtarefas, etiquetas e recorrência. Offline-first, com sincronização opcional com Nextcloud via CalDAV.",
     ktasksChip1: "Código aberto · GPL-3.0",
-    keplerSub: "Assistente de voz & texto · v1.1.0",
-    keplerDesc: "Fale ou digite em português e receba respostas em texto e em voz. Abre programas, lê documentos, pesquisa na web, desenha gráficos e cenas 3D interativas e controla o sistema, com uma IA que roda no seu computador. Sem placa de vídeo e sem conta.",
+    keplerSub: "Assistente de voz, texto & código · v1.4.1",
+    keplerDesc: "Fale ou digite em português com IA local (Ollama / llamafile) ou APIs na nuvem. Inclui app nativo para Plasma e modo kepler-code no terminal com guardrails, diffs e undo.",
     keplerChip1: "Livre para uso pessoal",
     keplerChip2: "Terminal · Plasma · KRunner",
     kllmSub: "Chat com IA local · v1.1.0",
@@ -73,7 +76,7 @@
     kdockDesc: "Gerencie o Docker do seu computador: inicie, pare e remova contêineres, veja os logs ao vivo e o uso de CPU e memória. Rode stacks do Compose, baixe e execute imagens e limpe volumes, redes e dados sem uso, com ícone na bandeja.",
     kdockChip2: "Pacote Arch · Qt 6 / Kirigami",
     konstelaSub: "Navegador web · v1.0.47",
-    konstelaDesc: "Um navegador web privado para o Plasma, que roda isolado, bloqueia anúncios e rastreadores e guarda suas senhas cifradas. Abas paradas entram em repouso para economizar memória, e downloads, KRunner e KDE Connect já vêm integrados.",
+    konstelaDesc: "Navegador web privado e isolado para Plasma, com DRM Widevine, bloqueador de anúncios e rastreadores, senhas cifradas, abas em repouso e integração nativa com downloads, KRunner e KDE Connect.",
     konstelaChip2: "Pacote Arch · Qt WebEngine / Kirigami",
     btnInstall: "Instalar",
     chipFree: "Uso gratuito",
@@ -114,7 +117,7 @@
     const dark = resolvedDark();
     document.querySelectorAll("img[data-shot]").forEach((img) => {
       const hasDark = img.getAttribute("data-dark") === "1";
-      const src = img.getAttribute("data-shot") + (dark && hasDark ? "-dark" : "") + ".png";
+      const src = img.getAttribute("data-shot") + (dark && hasDark ? "-dark" : "") + ".png?v=" + ASSET_VER;
       if (img.getAttribute("src") !== src) img.setAttribute("src", src);
     });
   }
