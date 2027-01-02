@@ -14,7 +14,7 @@
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxClose = document.getElementById("lightboxClose");
 
-  const ASSET_VER = "20270101";
+  const ASSET_VER = "20270101b";
 
   const screens = {
     konstela: { title: "Konstela", icon: "assets/konstela.svg", shot: "assets/konstela-shot", dark: true },
